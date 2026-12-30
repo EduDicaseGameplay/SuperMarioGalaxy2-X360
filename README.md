@@ -15,8 +15,21 @@ A native, unofficial port of the Wii game to RGH/JTAG Xbox 360 consoles. It is a
 
 ## Status
 
-In development. An earlier version ran for 25 minutes on a real console without crashing, at a median of 54 FPS.
-The goal is a steady 60.
+In development. The current version is **0.4.2**, tested on a real console for almost 5 minutes: no crash, no sound gaps,
+and close to 60 FPS almost all the time. An earlier version ran for 25 minutes without crashing.
+
+### What's new in 0.4.2
+
+- **Sound:** fixed a fault that could leave the whole game silent. The console log of this test shows no gaps
+- **Performance:** the giant Bowser scene in the prologue is slow for about 20 seconds instead of a full minute
+- **Smoothness:** fixed 0.4 second pauses seen every 10 seconds in version 0.4.1
+- **Controls screen:** the opening screen now shows the Xbox 360 controller, in all four languages
+
+### Known issues
+
+- The giant Bowser scene still drops to about 24 FPS at its heaviest moment
+- Short pauses when entering some scenes
+- Most of the game has not been played on a real console yet
 
 ## Features
 

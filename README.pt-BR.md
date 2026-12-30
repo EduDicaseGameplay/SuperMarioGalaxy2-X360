@@ -15,8 +15,21 @@ Port nativo e não oficial do jogo de Wii para Xbox 360 com RGH/JTAG. É um prog
 
 ## Situação
 
-Em desenvolvimento. Uma versão anterior rodou 25 minutos em um console real sem travar, com mediana de 54 quadros por
-segundo. A meta é manter 60.
+Em desenvolvimento. A versão atual é a **0.4.2**, testada em um console real por quase 5 minutos: sem travar, sem falhas de
+som e perto de 60 quadros por segundo quase o tempo todo. Uma versão anterior rodou 25 minutos sem travar.
+
+### Novidades da 0.4.2
+
+- **Som:** corrigida uma falha que podia deixar o jogo inteiro mudo. O registro deste teste no console não tem falhas de som
+- **Desempenho:** a cena do Bowser gigante, no prólogo, fica lenta por cerca de 20 segundos, e não mais por um minuto
+- **Fluidez:** corrigidas as pausas de 0,4 segundo que apareciam a cada 10 segundos na versão 0.4.1
+- **Tela de comandos:** a abertura agora mostra o controle do Xbox 360, nos quatro idiomas
+
+### Problemas conhecidos
+
+- A cena do Bowser gigante ainda cai a uns 24 quadros por segundo no momento mais pesado
+- Pausas curtas ao entrar em algumas cenas
+- A maior parte do jogo ainda não foi jogada em um console real
 
 ## Recursos
 
